@@ -34,13 +34,15 @@ You can easily search for any text in the event's title or search by category
 
 
 <h2>Pagination</h2>
-<div>
+ <div>
 Pagination will be rendered if we have more than 9 events to display according to your current search request.
-</div>
+ </div>
 <br/>
+
 <a href='#' target="_blank" >
         <img width='550' height='auto' src='public/assets/images/about/homepage-pagination-v2.jpg' />
-</a><br/><br/><br/>
+</a>
+<br/><br/><br/>
 
 
 
